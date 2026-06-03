@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935650978246",
+    "project_id": "quicktalk-d9113",
+    "storage_bucket": "quicktalk-d9113.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935650978246:android:d5bb76e257e3d910302ac7",
+        "android_client_info": {
+          "package_name": "com.example.quick_talk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6UZEpf6RypPcDe-Ge8GfMsuaTk9VT7Jg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
